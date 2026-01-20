@@ -1,1 +1,0 @@
-# salla-ai-bot
